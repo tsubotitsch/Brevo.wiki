@@ -66,7 +66,6 @@ Accept wildcard characters: False
 
 ### -emptyContactsAttributes
 Defaults to false
-
 To facilitate the choice to erase any attribute of the existing contacts with empty value.
 emptyContactsAttributes = true means the empty fields in your import will erase any attribute that currently contain data in Brevo, & emptyContactsAttributes = false means the empty fields will not affect your existing data ( only available if updateExistingContacts set to true )
 
@@ -235,7 +234,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## INPUTS
 
 ### None
-
 ## OUTPUTS
 
 ### System.Object

@@ -53,8 +53,7 @@ array of objects.
 Mandatory in case of dedicated IP.
 IPs to associate to the sender.
 For example: @(
-
-@{ip = "x.x.x.x"; domain = "mydomain.com";weight = 1})
+    @{ip = "x.x.x.x"; domain = "mydomain.com";weight = 1})
 
 ```yaml
 Type: Object
@@ -104,7 +103,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## INPUTS
 
 ### None
-
 ## OUTPUTS
 
 ### System.Object

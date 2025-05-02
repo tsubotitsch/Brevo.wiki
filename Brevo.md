@@ -2,7 +2,7 @@
 Module Name: Brevo
 Module Guid: 81d5d256-bef2-454c-9ffb-e6b896269684
 Download Help Link: {{ Update Download Link }}
-Help Version: 0.3.0
+Help Version: 0.3.1
 Locale: en-US
 ---
 
