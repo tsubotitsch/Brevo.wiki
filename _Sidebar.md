@@ -1,42 +1,55 @@
-﻿### General
-
-- [Brevo](Brevo)
+[Home](HOME.md)
 
 ### Commands
 
-- [Add ContactListMember](Add-ContactListMember)
-- [Confirm Domain](Confirm-Domain)
-- [Connect Brevo](Connect-Brevo)
-- [Disconnect Brevo](Disconnect-Brevo)
-- [Get Account](Get-Account)
-- [Get Contact](Get-Contact)
-- [Get ContactAttribute](Get-ContactAttribute)
-- [Get ContactFolder](Get-ContactFolder)
-- [Get ContactList](Get-ContactList)
-- [Get ContactListMember](Get-ContactListMember)
-- [Get ContactSegment](Get-ContactSegment)
-- [Get Domain](Get-Domain)
-- [Get EmailCampaign](Get-EmailCampaign)
-- [Get Sender](Get-Sender)
-- [Get User](Get-User)
-- [Get UserActivitylog](Get-UserActivitylog)
-- [Get UserPermission](Get-UserPermission)
-- [Import Contact](Import-Contact)
-- [Invoke BrevoCall](Invoke-BrevoCall)
-- [New Contact](New-Contact)
-- [New ContactAttribute](New-ContactAttribute)
-- [New ContactFolder](New-ContactFolder)
-- [New ContactList](New-ContactList)
-- [New Domain](New-Domain)
-- [New Sender](New-Sender)
-- [Remove Contact](Remove-Contact)
-- [Remove ContactAttribute](Remove-ContactAttribute)
-- [Remove ContactFolder](Remove-ContactFolder)
-- [Remove ContactList](Remove-ContactList)
-- [Remove Domain](Remove-Domain)
-- [Remove EmailCampaign](Remove-EmailCampaign)
-- [Remove Sender](Remove-Sender)
-- [Send EmailCampaign](Send-EmailCampaign)
-- [Test Domain](Test-Domain)
-- [Update Contact](Update-Contact)
-- [Update ContactList](Update-ContactList)
+- [Connect-Brevo](Connect-Brevo.md)
+- [Disconnect-Brevo](Disconnect-Brevo.md)
+- [Invoke-BrevoCall](Invoke-BrevoCall.md)
+- Account and Settings
+  - Accounts
+    - [Get-Account](Get-Account.md)
+  - Domains
+    - [Confirm-Domain](Confirm-Domain.md)
+    - [Get-Domain](Get-Domain.md)
+    - [New-Domain](New-Domain.md)
+    - [Remove-Domain](Remove-Domain.md)
+    - [Test-Domain](Test-Domain.md)
+  - Senders
+    - [Get-Sender](Get-Sender.md)
+    - [New-Sender](New-Sender.md)
+    - [Remove-Sender](Remove-Sender.md)
+  - User
+    - [Get-User](Get-User.md)
+    - [Get-UserActivitylog](Get-UserActivitylog.md)
+    - [Get-UserPermission](Get-UserPermission.md)
+    - [Send-UserInvitation](Send-UserInvitation.md)
+- Contact Management
+  - Attribute
+    - [Get-ContactAttribute](Get-ContactAttribute.md)
+    - [New-ContactAttribute](New-ContactAttribute.md)
+    - [Remove-ContactAttribute](Remove-ContactAttribute.md)
+  - Contact
+    - [Get-Contact](Get-Contact.md)
+    - [Import-Contact](Import-Contact.md)
+    - [New-Contact](New-Contact.md)
+    - [Remove-Contact](Remove-Contact.md)
+    - [Update-Contact](Update-Contact.md)
+  - Folder
+    - [Get-ContactFolder](Get-ContactFolder.md)
+    - [New-ContactFolder](New-ContactFolder.md)
+    - [Remove-ContactFolder](Remove-ContactFolder.md)
+  - List
+    - [Add-ContactListMember](Add-ContactListMember.md)
+    - [Get-ContactList](Get-ContactList.md)
+    - [Get-ContactListMember](Get-ContactListMember.md)
+    - [New-ContactList](New-ContactList.md)
+    - [Remove-ContactList](Remove-ContactList.md)
+    - [Update-ContactList](Update-ContactList.md)
+  - Segment
+    - [Get-ContactSegment](Get-ContactSegment.md)
+- Marketing
+  - Email Campains
+    - [Get-EmailCampaign](Get-EmailCampaign.md)
+    - [Remove-EmailCampaign](Remove-EmailCampaign.md)
+    - [Send-EmailCampaign](Send-EmailCampaign.md)
+

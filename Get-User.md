@@ -1,12 +1,3 @@
----
-Category: Commands
-external help file: Brevo-help.xml
-Module Name: Brevo
-online version:
-schema: 2.0.0
-Type: Command
----
-
 # Get-User
 
 ## SYNOPSIS
@@ -41,3 +32,4 @@ PS C:\> {{ Add example code here }}
 ## NOTES
 
 ## RELATED LINKS
+

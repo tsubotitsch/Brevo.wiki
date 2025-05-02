@@ -1,12 +1,3 @@
----
-Category: Commands
-external help file: Brevo-help.xml
-Module Name: Brevo
-online version:
-schema: 2.0.0
-Type: Command
----
-
 # Disconnect-Brevo
 
 ## SYNOPSIS
@@ -55,6 +46,8 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## OUTPUTS
 
+### True if the disconnection was successful, otherwise nothing.
 ## NOTES
 
 ## RELATED LINKS
+

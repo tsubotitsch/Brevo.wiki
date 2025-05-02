@@ -1,12 +1,3 @@
----
-Category: Commands
-external help file: Brevo-help.xml
-Module Name: Brevo
-online version:
-schema: 2.0.0
-Type: Command
----
-
 # Get-Contact
 
 ## SYNOPSIS
@@ -247,3 +238,4 @@ This function constructs a query string based on the provided parameters and
 makes a GET request to the Brevo API using the Invoke-BrevoCall function.
 
 ## RELATED LINKS
+

@@ -1,12 +1,3 @@
----
-Category: Commands
-external help file: Brevo-help.xml
-Module Name: Brevo
-online version:
-schema: 2.0.0
-Type: Command
----
-
 # Remove-Contact
 
 ## SYNOPSIS
@@ -112,3 +103,4 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 This function supports ShouldProcess for safety, and has a high confirm impact.
 
 ## RELATED LINKS
+

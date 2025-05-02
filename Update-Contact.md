@@ -1,13 +1,3 @@
----
-Category: Commands
-external help file: Brevo-help.xml
-Module Name: Brevo
-online version: https://developers.brevo.com/reference/updatecontact
-https://developers.brevo.com/reference/updatebatchcontacts
-schema: 2.0.0
-Type: Command
----
-
 # Update-Contact
 
 ## SYNOPSIS
@@ -187,4 +177,5 @@ https://developers.brevo.com/reference/updatebatchcontacts)
 
 [https://developers.brevo.com/reference/updatecontact
 https://developers.brevo.com/reference/updatebatchcontacts]()
+
 

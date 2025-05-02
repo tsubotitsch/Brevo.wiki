@@ -1,11 +1,3 @@
----
-Module Name: Brevo
-Module Guid: 81d5d256-bef2-454c-9ffb-e6b896269684
-Download Help Link: {{ Update Download Link }}
-Help Version: 0.3.2
-Locale: en-US
----
-
 # Brevo Module
 ## Description
 {{ Fill in the Description }}
@@ -118,4 +110,5 @@ Locale: en-US
 
 ### [Update-ContactList](Update-ContactList.md)
 {{ Fill in the Description }}
+
 

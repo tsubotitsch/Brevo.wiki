@@ -1,35 +1,27 @@
----
-Category: Commands
-external help file: Brevo-help.xml
-Module Name: Brevo
-online version:
-schema: 2.0.0
-Type: Command
----
-
 # Connect-Brevo
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Connects to the Brevo API using the provided API key and URI.
 
 ## SYNTAX
 
 ```
-Connect-Brevo [-APIkey] <PSCredential> [[-APIuri] <String>] [-ProgressAction <ActionPreference>]
+Connect-Brevo [-APIkey] <PSCredential> [[-APIuri] <String>] [-NoWelcome] [-ProgressAction <ActionPreference>]
  [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+The \`Connect-Brevo\` function authenticates to the Brevo API using the provided API key and optional API URI. 
+It sets the API URI and API key as script-scoped variables and attempts to connect to the Brevo API.
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Connect-Brevo -APIkey (Get-Credential)
 ```
 
-{{ Add example description here }}
+Connects to the Brevo API using the provided API key and the default API URI.
 
 ## PARAMETERS
 
@@ -42,7 +34,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 0
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -59,8 +51,23 @@ Parameter Sets: (All)
 Aliases: uri, apiurl
 
 Required: False
-Position: 1
-Default value: None
+Position: 2
+Default value: Https://api.brevo.com/v3
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -NoWelcome
+Suppresses the welcome message.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -85,10 +92,12 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
+### The function does not accept pipeline input.
 ## OUTPUTS
 
-### System.Object
+### Returns $null if the connection fails, or the account information if the connection is successful.
+### If the -NoWelcome switch is used, it returns $true if the connection is successful, otherwise $null.
 ## NOTES
 
 ## RELATED LINKS
+
