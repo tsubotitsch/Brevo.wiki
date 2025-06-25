@@ -1,7 +1,7 @@
 # Invoke-BrevoCall
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Makes API calls to the Brevo API.
 
 ## SYNTAX
 
@@ -11,21 +11,36 @@ Invoke-BrevoCall -uri <String> [-method <Object>] [-body <Object>] [-limit <Obje
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+This function is used to interact with the Brevo API by making RESTful API calls. 
+It supports various HTTP methods, handles pagination, and allows for flexible API interactions.
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+# Example: Retrieve a list of contacts with pagination
+Invoke-BrevoCall -uri "/contacts" -method "GET" -limit 50 -offset 0
 ```
 
-{{ Add example description here }}
+### EXAMPLE 2
+```
+# Example: Create a new contact
+$body = @{
+    email = "test@example.com"
+    attributes = @{
+        FNAME = "John"
+        LNAME = "Doe"
+    }
+    listIds = @(1, 2)
+}
+Invoke-BrevoCall -uri "/contacts" -method "POST" -body $body
+```
 
 ## PARAMETERS
 
 ### -body
-{{ Fill body Description }}
+The request body for methods like POST or PUT.
+This should be a PowerShell object that will be converted to JSON.
 
 ```yaml
 Type: Object
@@ -41,7 +56,7 @@ Accept wildcard characters: False
 
 ### -limit
 The number of results returned per page.
-The default and maximum value may vary per API
+The default and maximum value may vary per API.
 
 ```yaml
 Type: Object
@@ -56,24 +71,26 @@ Accept wildcard characters: False
 ```
 
 ### -method
-The HTTP method to use for the API call
+The HTTP method to use for the API call.
+Supported methods are GET, POST, PUT, DELETE, and PATCH.
+Default: GET.
 
 ```yaml
 Type: Object
 Parameter Sets: (All)
 Aliases:
-Accepted values: GET, POST, PUT, DELETE, PATCH
 
 Required: False
 Position: Named
-Default value: None
+Default value: GET
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
 ### -offset
 The index of the first document in the page (starting with 0).
-For example, if the limit is 50 and you want to retrieve the page 2, then offset=50
+For example, if the limit is 50 and you want to retrieve page 2, set offset to 50.
+Default: 0.
 
 ```yaml
 Type: Object
@@ -82,7 +99,7 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: None
+Default value: 0
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -103,7 +120,8 @@ Accept wildcard characters: False
 ```
 
 ### -returnobject
-The object with should be returned, if empty the full response will be returned
+Specifies a specific object to return from the API response.
+If not specified, the full response will be returned.
 
 ```yaml
 Type: Object
@@ -118,8 +136,8 @@ Accept wildcard characters: False
 ```
 
 ### -uri
-The URI of the API call.
-This should be the relative URI to the base URI provided in Connect-Brevo
+The relative URI of the API endpoint.
+This should be relative to the base URI provided in Connect-Brevo.
 
 ```yaml
 Type: String
@@ -138,11 +156,11 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
 ## OUTPUTS
 
-### System.Object
 ## NOTES
+- Requires the Connect-Brevo function to be called first to set up the base URI and API key.
+- Handles pagination automatically if the API response includes a "count" property.
 
 ## RELATED LINKS
 

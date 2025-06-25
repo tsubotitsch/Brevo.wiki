@@ -3,10 +3,10 @@
 {{ Fill in the Description }}
 
 ## Brevo Cmdlets
-### [Add-ContactListMember](Add-ContactListMember.md)
+### [Add-BrevoContactListMember](Add-BrevoContactListMember.md)
 {{ Fill in the Description }}
 
-### [Confirm-Domain](Confirm-Domain.md)
+### [Confirm-BrevoDomain](Confirm-BrevoDomain.md)
 {{ Fill in the Description }}
 
 ### [Connect-Brevo](Connect-Brevo.md)
@@ -15,100 +15,112 @@
 ### [Disconnect-Brevo](Disconnect-Brevo.md)
 {{ Fill in the Description }}
 
-### [Get-Account](Get-Account.md)
+### [Get-BrevoAccount](Get-BrevoAccount.md)
 {{ Fill in the Description }}
 
-### [Get-Contact](Get-Contact.md)
+### [Get-BrevoContact](Get-BrevoContact.md)
 {{ Fill in the Description }}
 
-### [Get-ContactAttribute](Get-ContactAttribute.md)
+### [Get-BrevoContactAttribute](Get-BrevoContactAttribute.md)
 {{ Fill in the Description }}
 
-### [Get-ContactFolder](Get-ContactFolder.md)
+### [Get-BrevoContactFolder](Get-BrevoContactFolder.md)
 {{ Fill in the Description }}
 
-### [Get-ContactList](Get-ContactList.md)
+### [Get-BrevoContactList](Get-BrevoContactList.md)
 {{ Fill in the Description }}
 
-### [Get-ContactListMember](Get-ContactListMember.md)
+### [Get-BrevoContactListMember](Get-BrevoContactListMember.md)
 {{ Fill in the Description }}
 
-### [Get-ContactSegment](Get-ContactSegment.md)
+### [Get-BrevoContactSegment](Get-BrevoContactSegment.md)
 {{ Fill in the Description }}
 
-### [Get-Domain](Get-Domain.md)
+### [Get-BrevoDomain](Get-BrevoDomain.md)
 {{ Fill in the Description }}
 
-### [Get-EmailCampaign](Get-EmailCampaign.md)
+### [Get-BrevoEmailCampaign](Get-BrevoEmailCampaign.md)
 {{ Fill in the Description }}
 
-### [Get-Sender](Get-Sender.md)
+### [Get-BrevoNote](Get-BrevoNote.md)
 {{ Fill in the Description }}
 
-### [Get-User](Get-User.md)
+### [Get-BrevoSender](Get-BrevoSender.md)
 {{ Fill in the Description }}
 
-### [Get-UserActivitylog](Get-UserActivitylog.md)
+### [Get-BrevoUser](Get-BrevoUser.md)
 {{ Fill in the Description }}
 
-### [Get-UserPermission](Get-UserPermission.md)
+### [Get-BrevoUserActivitylog](Get-BrevoUserActivitylog.md)
 {{ Fill in the Description }}
 
-### [Import-Contact](Import-Contact.md)
+### [Get-BrevoUserPermission](Get-BrevoUserPermission.md)
+{{ Fill in the Description }}
+
+### [Import-BrevoContact](Import-BrevoContact.md)
 {{ Fill in the Description }}
 
 ### [Invoke-BrevoCall](Invoke-BrevoCall.md)
 {{ Fill in the Description }}
 
-### [New-Contact](New-Contact.md)
+### [New-BrevoContact](New-BrevoContact.md)
 {{ Fill in the Description }}
 
-### [New-ContactAttribute](New-ContactAttribute.md)
+### [New-BrevoContactAttribute](New-BrevoContactAttribute.md)
 {{ Fill in the Description }}
 
-### [New-ContactFolder](New-ContactFolder.md)
+### [New-BrevoContactFolder](New-BrevoContactFolder.md)
 {{ Fill in the Description }}
 
-### [New-ContactList](New-ContactList.md)
+### [New-BrevoContactList](New-BrevoContactList.md)
 {{ Fill in the Description }}
 
-### [New-Domain](New-Domain.md)
+### [New-BrevoDomain](New-BrevoDomain.md)
 {{ Fill in the Description }}
 
-### [New-Sender](New-Sender.md)
+### [New-BrevoNote](New-BrevoNote.md)
 {{ Fill in the Description }}
 
-### [Remove-Contact](Remove-Contact.md)
+### [New-BrevoSender](New-BrevoSender.md)
 {{ Fill in the Description }}
 
-### [Remove-ContactAttribute](Remove-ContactAttribute.md)
+### [Remove-BrevoContact](Remove-BrevoContact.md)
 {{ Fill in the Description }}
 
-### [Remove-ContactFolder](Remove-ContactFolder.md)
+### [Remove-BrevoContactAttribute](Remove-BrevoContactAttribute.md)
 {{ Fill in the Description }}
 
-### [Remove-ContactList](Remove-ContactList.md)
+### [Remove-BrevoContactFolder](Remove-BrevoContactFolder.md)
 {{ Fill in the Description }}
 
-### [Remove-Domain](Remove-Domain.md)
+### [Remove-BrevoContactList](Remove-BrevoContactList.md)
 {{ Fill in the Description }}
 
-### [Remove-EmailCampaign](Remove-EmailCampaign.md)
+### [Remove-BrevoDomain](Remove-BrevoDomain.md)
 {{ Fill in the Description }}
 
-### [Remove-Sender](Remove-Sender.md)
+### [Remove-BrevoEmailCampaign](Remove-BrevoEmailCampaign.md)
 {{ Fill in the Description }}
 
-### [Send-EmailCampaign](Send-EmailCampaign.md)
+### [Remove-BrevoNote](Remove-BrevoNote.md)
 {{ Fill in the Description }}
 
-### [Test-Domain](Test-Domain.md)
+### [Remove-BrevoSender](Remove-BrevoSender.md)
 {{ Fill in the Description }}
 
-### [Update-Contact](Update-Contact.md)
+### [Send-BrevoEmailCampaign](Send-BrevoEmailCampaign.md)
 {{ Fill in the Description }}
 
-### [Update-ContactList](Update-ContactList.md)
+### [Test-BrevoDomain](Test-BrevoDomain.md)
+{{ Fill in the Description }}
+
+### [Update-BrevoContact](Update-BrevoContact.md)
+{{ Fill in the Description }}
+
+### [Update-BrevoContactList](Update-BrevoContactList.md)
+{{ Fill in the Description }}
+
+### [Update-BrevoNote](Update-BrevoNote.md)
 {{ Fill in the Description }}
 
 
