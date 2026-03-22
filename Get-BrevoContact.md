@@ -5,10 +5,18 @@ Retrieves contact information from the Brevo API based on specified parameters.
 
 ## SYNTAX
 
+### Id (Default)
 ```
-Get-BrevoContact [[-Id] <String>] [[-email] <String>] [[-limit] <Int32>] [[-offset] <Int32>] [[-sort] <String>]
- [[-modifiedSince] <Object>] [[-createdSince] <Object>] [[-segmentId] <Int32>] [[-listId] <Int32[]>]
- [[-filter] <String>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-BrevoContact [-Id <String>] [-limit <Int32>] [-offset <Int32>] [-sort <String>] [-modifiedSince <Object>]
+ [-createdSince <Object>] [-segmentId <Int32>] [-listId <Int32[]>] [-filter <String>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
+```
+
+### Email
+```
+Get-BrevoContact [-email <String>] [-limit <Int32>] [-offset <Int32>] [-sort <String>]
+ [-modifiedSince <Object>] [-createdSince <Object>] [-segmentId <Int32>] [-listId <Int32[]>] [-filter <String>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -52,7 +60,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 7
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -64,11 +72,11 @@ This is mandatory if Id is not provided.
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Email
 Aliases:
 
 Required: False
-Position: 2
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -93,7 +101,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 10
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -106,11 +114,11 @@ phone ID (for SMS), or contact ID.
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Id
 Aliases:
 
 Required: False
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -127,7 +135,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 3
+Position: Named
 Default value: 0
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -143,7 +151,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 9
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -159,7 +167,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 6
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -176,7 +184,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 4
+Position: Named
 Default value: 0
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -207,7 +215,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 8
+Position: Named
 Default value: 0
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -223,7 +231,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 5
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

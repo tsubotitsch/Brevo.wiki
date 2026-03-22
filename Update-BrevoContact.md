@@ -8,7 +8,7 @@ Updates a contact in Brevo.
 ```
 Update-BrevoContact [-Identifier] <String> [[-ext_id] <String>] [[-emailBlacklisted] <Boolean>]
  [[-smsBlacklisted] <Boolean>] [[-ListIds] <Int32[]>] [[-unlinkListIds] <Int32[]>] [[-attributes] <Object>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-AddMultiChoiceOptions] [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -25,7 +25,40 @@ Update-BrevoContact -Identifier "contact_id" -emailBlacklisted $true -ListIds @(
 
 This command updates the contact with the specified identifier, sets the email blacklisting status to true, adds the contact to lists with IDs 1, 2, and 3, and updates the contact's first name and last name.
 
+### EXAMPLE 2
+```
+update-BrevoContact -id 94 -attributes @{CITIES = "Vienna" }
+```
+
+This command updates the contact with id 94 by setting the multi-choice attribute "CITIES" to "Vienna".
+(clears all other existing values of CITIES)
+
+### EXAMPLE 3
+```
+update-BrevoContact -id 94 -attributes @{CITIES = "Vienna" } -AddMultiChoiceOptions
+```
+
+This command updates the contact with id 94 by adding "Vienna" to the existing multi-choice attribute "CITIES".
+
 ## PARAMETERS
+
+### -AddMultiChoiceOptions
+Options to add for a multiple-choice attribute.
+Use only if the attribute's category is 'normal'.
+Attention: multi-choice options must be available in Brevo before assigning them.
+If the parameter is not set, all values of the multi-choice attribute of the contact will be replaced.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -attributes
 Optional.
@@ -166,7 +199,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## OUTPUTS
 
-### The function returns the updated contact object.
+### none
 ## NOTES
 
 ## RELATED LINKS

@@ -6,8 +6,8 @@ Creates a new contact attribute in Brevo.
 ## SYNTAX
 
 ```
-New-BrevoContactAttribute [-attributeCategory] <Object> [-attributeName] <Object> [[-value] <Object>]
- [[-isRecurring] <Object>] [[-enumeration] <Object>] [[-multiCategoryOptions] <Object>] [[-type] <Object>]
+New-BrevoContactAttribute [-Category] <Object> [-Name] <Object> [[-value] <Object>] [[-isRecurring] <Object>]
+ [[-enumeration] <Object>] [[-multiCategoryOptions] <Object>] [[-type] <Object>]
  [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
@@ -18,21 +18,28 @@ The New-BrevoContactAttribute function creates a new contact attribute in Brevo 
 
 ### EXAMPLE 1
 ```
-New-BrevoContactAttribute -attributeCategory "normal" -attributeName "FirstName" -type "text"
+New-BrevoContactAttribute -Category "normal" -Name "FirstName" -type "text"
 ```
 
 Creates a new contact attribute with the category "normal", name "FirstName", and type "text".
 
 ### EXAMPLE 2
 ```
-New-BrevoContactAttribute -attributeCategory "category" -attributeName "Status" -enumeration @{"Active"="1"; "Inactive"="0"}
+New-BrevoContactAttribute -Category "category" -Name "Status" -enumeration @{"Active"="1"; "Inactive"="0"}
 ```
 
 Creates a new contact attribute with the category "category", name "Status", and an enumeration of values.
 
+### EXAMPLE 3
+```
+New-BrevoContactAttribute -Category normal -Name "TAGS" -type multiple-choice -multiCategoryOptions @("Option1", "Option2", "Option3")
+```
+
+Creates a new multiple-choice contact attribute with the category "normal", name "TAGS", type "multiple-choice", and specified options.
+
 ## PARAMETERS
 
-### -attributeCategory
+### -Category
 Specifies the category of the attribute.
 Valid values are "normal", "transactional", "category", "calculated", and "global".
 This parameter is mandatory.
@@ -40,26 +47,10 @@ This parameter is mandatory.
 ```yaml
 Type: Object
 Parameter Sets: (All)
-Aliases:
+Aliases: attributeCategory
 
 Required: True
 Position: 1
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -attributeName
-Specifies the name of the attribute.
-This parameter is mandatory.
-
-```yaml
-Type: Object
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: 2
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -111,6 +102,22 @@ Aliases:
 
 Required: False
 Position: 6
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Name
+Specifies the name of the attribute.
+This parameter is mandatory.
+
+```yaml
+Type: Object
+Parameter Sets: (All)
+Aliases: attributeName
+
+Required: True
+Position: 2
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

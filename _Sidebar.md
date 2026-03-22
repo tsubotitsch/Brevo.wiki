@@ -27,9 +27,13 @@
   - Attribute
     - [Get-BrevoContactAttribute](Get-BrevoContactAttribute)
     - [New-BrevoContactAttribute](New-BrevoContactAttribute)
+    - [New-BrevoContactAttributeMultipleChoiceOption](New-BrevoContactAttributeMultipleChoiceOption)
     - [Remove-BrevoContactAttribute](Remove-BrevoContactAttribute)
+    - [Remove-BrevoContactAttributeMultipleChoiceOption](Remove-BrevoContactAttributeMultipleChoiceOption)
+    - [Update-BrevoContactAttribute](Update-BrevoContactAttribute)
   - Contact
     - [Get-BrevoContact](Get-BrevoContact)
+    - [Get-BrevoContactEmailCampaignStatistic](Get-BrevoContactEmailCampaignStatistic)
     - [Import-BrevoContact](Import-BrevoContact)
     - [New-BrevoContact](New-BrevoContact)
     - [Remove-BrevoContact](Remove-BrevoContact)
@@ -38,6 +42,7 @@
     - [Get-BrevoContactFolder](Get-BrevoContactFolder)
     - [New-BrevoContactFolder](New-BrevoContactFolder)
     - [Remove-BrevoContactFolder](Remove-BrevoContactFolder)
+    - [Update-BrevoContactFolder](Update-BrevoContactFolder)
   - List
     - [Add-BrevoContactListMember](Add-BrevoContactListMember)
     - [Get-BrevoContactList](Get-BrevoContactList)

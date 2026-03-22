@@ -6,7 +6,8 @@ Retrieves contact attributes from the Brevo API.
 ## SYNTAX
 
 ```
-Get-BrevoContactAttribute [[-Name] <String[]>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-BrevoContactAttribute [[-Name] <String[]>] [[-Category] <String>] [[-Type] <String>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -39,7 +40,33 @@ Get-BrevoContactAttribute -Name "FirstName", "LastName"
 
 # Retrieve multiple contact attributes by names
 
+### EXAMPLE 4
+```
+Get-BrevoContactAttribute -Category normal -Type multiple-choice
+```
+
+# Retrieve all normal category multiple-choice contact attributes
+
 ## PARAMETERS
+
+### -Category
+The category of the contact attribute(s) to filter by.
+Valid values are "normal", 
+"transactional", "category", "calculated", and "global".
+If not specified, attributes 
+from all categories are returned.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 2
+Default value: Normal
+Accept pipeline input: False
+Accept wildcard characters: False
+```
 
 ### -Name
 The name of the contact attribute(s) to filter by.
@@ -75,6 +102,25 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -Type
+The type of the contact attribute(s) to filter by.
+Valid values are "text", "date", 
+"float", "boolean", and "multiple-choice".
+If not specified, attributes of all types 
+are returned.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### CommonParameters
 This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
@@ -82,6 +128,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## OUTPUTS
 
+### Returns an array of contact attribute objects.
 ## NOTES
 
 ## RELATED LINKS

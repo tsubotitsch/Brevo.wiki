@@ -7,8 +7,8 @@ Creates a new contact in Brevo with the specified details.
 
 ```
 New-BrevoContact [-Email] <String> [[-ext_id] <String>] [[-ListIds] <Int32[]>] [[-attributes] <Object>]
- [-emailBlacklisted] [-smsBlacklisted] [-updateEnabled] [[-smtpBlacklistSender] <String[]>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-emailBlacklisted] [-smsBlacklisted] [-updateEnabled] [-CreateMultiChoiceOptions]
+ [[-smtpBlacklistSender] <String[]>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -30,6 +30,7 @@ A hashtable containing attributes and their values for the contact.
 The attributes should be passed in uppercase letters.
 Ensure the attributes exist in your Brevo account.
 For example: \`-attributes @{"FIRSTNAME"="John"; "LASTNAME"="Doe"}\`.
+ATTENTION: multi-choice options must be available in Brevo before assigning them.
 
 ```yaml
 Type: Object
@@ -39,6 +40,22 @@ Aliases:
 Required: False
 Position: 4
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -CreateMultiChoiceOptions
+Options to add for a multiple-choice attribute.
+Use only if the attribute's category is 'normal' and the attribute's type is 'multiple-choice'
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

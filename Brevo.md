@@ -24,6 +24,9 @@
 ### [Get-BrevoContactAttribute](Get-BrevoContactAttribute.md)
 {{ Fill in the Description }}
 
+### [Get-BrevoContactEmailCampaignStatistic](Get-BrevoContactEmailCampaignStatistic.md)
+{{ Fill in the Description }}
+
 ### [Get-BrevoContactFolder](Get-BrevoContactFolder.md)
 {{ Fill in the Description }}
 
@@ -69,6 +72,9 @@
 ### [New-BrevoContactAttribute](New-BrevoContactAttribute.md)
 {{ Fill in the Description }}
 
+### [New-BrevoContactAttributeMultipleChoiceOption](New-BrevoContactAttributeMultipleChoiceOption.md)
+{{ Fill in the Description }}
+
 ### [New-BrevoContactFolder](New-BrevoContactFolder.md)
 {{ Fill in the Description }}
 
@@ -88,6 +94,9 @@
 {{ Fill in the Description }}
 
 ### [Remove-BrevoContactAttribute](Remove-BrevoContactAttribute.md)
+{{ Fill in the Description }}
+
+### [Remove-BrevoContactAttributeMultipleChoiceOption](Remove-BrevoContactAttributeMultipleChoiceOption.md)
 {{ Fill in the Description }}
 
 ### [Remove-BrevoContactFolder](Remove-BrevoContactFolder.md)
@@ -115,6 +124,12 @@
 {{ Fill in the Description }}
 
 ### [Update-BrevoContact](Update-BrevoContact.md)
+{{ Fill in the Description }}
+
+### [Update-BrevoContactAttribute](Update-BrevoContactAttribute.md)
+{{ Fill in the Description }}
+
+### [Update-BrevoContactFolder](Update-BrevoContactFolder.md)
 {{ Fill in the Description }}
 
 ### [Update-BrevoContactList](Update-BrevoContactList.md)
