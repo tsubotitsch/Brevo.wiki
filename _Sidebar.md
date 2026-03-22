@@ -53,11 +53,13 @@
   - Segment
     - [Get-BrevoContactSegment](Get-BrevoContactSegment)
 - Marketing
-  - Email Campains
+  - Email Campaigns
     - [Get-BrevoEmailCampaign](Get-BrevoEmailCampaign)
     - [Remove-BrevoEmailCampaign](Remove-BrevoEmailCampaign)
     - [Send-BrevoEmailCampaign](Send-BrevoEmailCampaign)
 - Sales CRM
+  - Companies
+    - [Get-BrevoCompany](Get-BrevoCompany)
   - Notes
     - [Get-BrevoNote](Get-BrevoNote)
     - [New-BrevoNote](New-BrevoNote)

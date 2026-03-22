@@ -18,6 +18,9 @@
 ### [Get-BrevoAccount](Get-BrevoAccount.md)
 {{ Fill in the Description }}
 
+### [Get-BrevoCompany](Get-BrevoCompany.md)
+{{ Fill in the Description }}
+
 ### [Get-BrevoContact](Get-BrevoContact.md)
 {{ Fill in the Description }}
 
