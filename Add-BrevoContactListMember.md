@@ -7,19 +7,19 @@ Adds members to a specified contact list in Brevo.
 
 ### AddContactToListByEmails
 ```
-Add-BrevoContactListMember -listId <Int32> -emails <String[]> [-ProgressAction <ActionPreference>]
+Add-BrevoContactListMember -listId <Int32> -emails <String[]> 
  [<CommonParameters>]
 ```
 
 ### AddContactToListByIds
 ```
-Add-BrevoContactListMember -listId <Int32> [-ids <Int32[]>] [-ProgressAction <ActionPreference>]
+Add-BrevoContactListMember -listId <Int32> [-ids <Int32[]>] 
  [<CommonParameters>]
 ```
 
 ### AddContactToListByExtIds
 ```
-Add-BrevoContactListMember -listId <Int32> [-extids <Int32[]>] [-ProgressAction <ActionPreference>]
+Add-BrevoContactListMember -listId <Int32> [-extids <Int32[]>] 
  [<CommonParameters>]
 ```
 
@@ -120,21 +120,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### CommonParameters
 This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
@@ -148,4 +133,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 - Ensure that you provide at least one of the parameters: emails, ids, or extids.
 
 ## RELATED LINKS
+
+
 

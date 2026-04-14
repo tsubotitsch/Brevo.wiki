@@ -6,7 +6,7 @@ Removes a specified mail domain.
 ## SYNTAX
 
 ```
-Remove-BrevoDomain [-name] <String> [-ProgressAction <ActionPreference>] [-WhatIf] [-Confirm]
+Remove-BrevoDomain [-name] <String> [-WhatIf] [-Confirm]
  [<CommonParameters>]
 ```
 
@@ -36,21 +36,6 @@ Aliases:
 
 Required: True
 Position: 1
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -97,4 +82,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
+
+
 

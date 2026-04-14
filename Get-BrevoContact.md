@@ -9,14 +9,14 @@ Retrieves contact information from the Brevo API based on specified parameters.
 ```
 Get-BrevoContact [-Id <String>] [-limit <Int32>] [-offset <Int32>] [-sort <String>] [-modifiedSince <Object>]
  [-createdSince <Object>] [-segmentId <Int32>] [-listId <Int32[]>] [-filter <String>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ### Email
 ```
 Get-BrevoContact [-email <String>] [-limit <Int32>] [-offset <Int32>] [-sort <String>]
  [-modifiedSince <Object>] [-createdSince <Object>] [-segmentId <Int32>] [-listId <Int32[]>] [-filter <String>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -84,16 +84,16 @@ Accept wildcard characters: False
 
 ### -filter
 Filters the contacts based on attributes.
-The allowed operator is \`equals\`. 
+The allowed operator is `equals`. 
 For multiple-choice options, the filter applies an AND condition between the options. 
 For category attributes, the filter works with both ID and value. 
 Examples:
-- \`filter=equals(FIRSTNAME,"Antoine")\`
-- \`filter=equals(B1, true)\`
-- \`filter=equals(DOB, "1989-11-23")\`
-- \`filter=equals(GENDER, "1")\`
-- \`filter=equals(GENDER, "MALE")\`
-- \`filter=equals(COUNTRY,"USA, INDIA")\`
+- `filter=equals(FIRSTNAME,"Antoine")`
+- `filter=equals(B1, true)`
+- `filter=equals(DOB, "1989-11-23")`
+- `filter=equals(GENDER, "1")`
+- `filter=equals(GENDER, "MALE")`
+- `filter=equals(COUNTRY,"USA, INDIA")`
 
 ```yaml
 Type: String
@@ -190,24 +190,9 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -segmentId
 Filters the contacts by the ID of the segment.
-Either \`listId\` or \`segmentId\` can be passed.
+Either `listId` or `segmentId` can be passed.
 
 ```yaml
 Type: Int32
@@ -247,4 +232,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
+
+
 

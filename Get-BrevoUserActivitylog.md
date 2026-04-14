@@ -8,7 +8,7 @@ Get user activity logs.
 
 ```
 Get-BrevoUserActivitylog [[-startDate] <String>] [[-endDate] <String>] [[-email] <String>] [[-limit] <Int32>]
- [[-offset] <Int32>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [[-offset] <Int32>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -103,21 +103,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -startDate
 Optional.
 The start date in UTC date (YYYY-MM-DD) format to filter the activity logs. 
@@ -145,4 +130,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
+
+
 

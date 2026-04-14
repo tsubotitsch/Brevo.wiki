@@ -8,7 +8,7 @@ Retrieves email campaigns based on specified filters.
 ```
 Get-BrevoEmailCampaign [[-id] <Int32[]>] [[-name] <String[]>] [[-type] <String>] [[-status] <String>]
  [[-statistics] <String>] [[-startDate] <String>] [[-endDate] <String>] [[-limit] <String>] [[-offset] <Int32>]
- [[-sort] <String>] [[-excludeHtmlContent] <Boolean>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [[-sort] <String>] [[-excludeHtmlContent] <Boolean>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -131,21 +131,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -sort
 Sort the results in the ascending/descending order of record creation.
 Default order is descending if sort is not passed.
@@ -240,4 +225,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
+
+
 

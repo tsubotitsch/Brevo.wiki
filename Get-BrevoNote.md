@@ -8,12 +8,12 @@ Retrieves notes from Brevo CRM.
 ### List (Default)
 ```
 Get-BrevoNote [-Entity <String>] [-EntityIds <String>] [-DateFrom <Int64>] [-DateTo <Int64>] [-Offset <Int64>]
- [-Limit <Int64>] [-Sort <String>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-Limit <Int64>] [-Sort <String>] [<CommonParameters>]
 ```
 
 ### ById
 ```
-Get-BrevoNote -Id <String> [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-BrevoNote -Id <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -153,21 +153,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -Sort
 The sort order for the results.
 Valid values are "asc" or "desc".
@@ -198,5 +183,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 [https://developers.brevo.com/reference/get-a-note](https://developers.brevo.com/reference/get-a-note)
 
 [https://developers.brevo.com/reference/get-all-notes](https://developers.brevo.com/reference/get-all-notes)
+
+
 
 

@@ -9,21 +9,21 @@
 ```
 Import-BrevoContact -fileUrl <String> -ListIds <Int32[]> [-notifyUrl <Object>] [-newList <Object>]
  [-emailBlacklist <Boolean>] [-smsBlacklist <Boolean>] [-updateExistingContacts <Boolean>]
- [-emptyContactsAttributes <Boolean>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-emptyContactsAttributes <Boolean>] [<CommonParameters>]
 ```
 
 ### File
 ```
 Import-BrevoContact -fileBody <String> -ListIds <Int32[]> [-notifyUrl <Object>] [-newList <Object>]
  [-emailBlacklist <Boolean>] [-smsBlacklist <Boolean>] [-updateExistingContacts <Boolean>]
- [-emptyContactsAttributes <Boolean>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-emptyContactsAttributes <Boolean>] [<CommonParameters>]
 ```
 
 ### Json
 ```
 Import-BrevoContact -jsonBody <Object> -ListIds <Int32[]> [-notifyUrl <Object>] [-newList <Object>]
  [-emailBlacklist <Boolean>] [-smsBlacklist <Boolean>] [-updateExistingContacts <Boolean>]
- [-emptyContactsAttributes <Boolean>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-emptyContactsAttributes <Boolean>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -33,7 +33,7 @@ Import-BrevoContact -jsonBody <Object> -ListIds <Int32[]> [-notifyUrl <Object>] 
 
 ### Example 1
 ```powershell
-PS C:\> {{ Add example code here }}
+PS C:> {{ Add example code here }}
 ```
 
 {{ Add example description here }}
@@ -174,21 +174,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -smsBlacklist
 To blacklist all the contacts for SMS, set this field to true.
 
@@ -231,4 +216,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
+
+
 

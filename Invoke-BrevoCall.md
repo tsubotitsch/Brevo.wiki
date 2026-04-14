@@ -8,13 +8,13 @@ Makes API calls to the Brevo API.
 ### Body
 ```
 Invoke-BrevoCall -uri <String> [-method <Object>] [-body <Object>] [-limit <Object>] [-offset <Object>]
- [-returnobject <Object>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-returnobject <Object>] [<CommonParameters>]
 ```
 
 ### Form
 ```
 Invoke-BrevoCall -uri <String> [-method <Object>] [-Form <Hashtable>] [-limit <Object>] [-offset <Object>]
- [-returnobject <Object>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-returnobject <Object>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -126,21 +126,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -returnobject
 Specifies a specific object to return from the API response.
 If not specified, the full response will be returned.
@@ -185,4 +170,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 - Handles pagination automatically if the API response includes a "count" property.
 
 ## RELATED LINKS
+
+
 

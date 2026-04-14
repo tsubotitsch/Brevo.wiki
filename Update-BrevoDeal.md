@@ -8,7 +8,7 @@ Updates an existing deal in Brevo CRM.
 ```
 Update-BrevoDeal [-Id] <String> [[-Title] <String>] [[-Value] <Decimal>] [[-Currency] <String>]
  [[-Status] <String>] [[-StageId] <String>] [[-ExpectedCloseDate] <DateTime>]
- [[-ProbabilityPercentage] <Int32>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [[-ProbabilityPercentage] <Int32>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -87,21 +87,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -StageId
 The updated stage ID.
 
@@ -174,5 +159,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## RELATED LINKS
 
 [https://developers.brevo.com/reference/update-a-deal](https://developers.brevo.com/reference/update-a-deal)
+
+
 
 

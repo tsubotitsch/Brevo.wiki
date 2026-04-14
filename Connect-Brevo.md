@@ -6,12 +6,12 @@ Connects to the Brevo API using the provided API key and URI.
 ## SYNTAX
 
 ```
-Connect-Brevo [-APIkey] <PSCredential> [[-APIuri] <String>] [-NoWelcome] [-ProgressAction <ActionPreference>]
+Connect-Brevo [-APIkey] <PSCredential> [[-APIuri] <String>] [-NoWelcome] 
  [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-The \`Connect-Brevo\` function authenticates to the Brevo API using the provided API key and optional API URI. 
+The `Connect-Brevo` function authenticates to the Brevo API using the provided API key and optional API URI. 
 It sets the API URI and API key as script-scoped variables and attempts to connect to the Brevo API.
 
 ## EXAMPLES
@@ -72,21 +72,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### CommonParameters
 This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
@@ -100,4 +85,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
+
+
 

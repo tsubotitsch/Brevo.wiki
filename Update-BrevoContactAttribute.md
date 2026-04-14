@@ -8,7 +8,7 @@ Update an existing contact attribute in Brevo.
 ```
 Update-BrevoContactAttribute [-Category] <String> [-Name] <String> [[-NewName] <String>] [[-Type] <String>]
  [[-Enumeration] <Object>] [[-MultiCategoryOption] <Object>] [[-Value] <Object>] [[-IsRecurring] <Boolean>]
- [-ProgressAction <ActionPreference>] [-WhatIf] [-Confirm] [<CommonParameters>]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -128,21 +128,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -Type
 Type of the attribute.
 Valid values: "text", "date", "float", "boolean", "multiple-choice", "id", "category".
@@ -216,4 +201,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
+
+
 

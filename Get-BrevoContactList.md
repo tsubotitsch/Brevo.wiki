@@ -8,19 +8,19 @@ Retrieves contact lists or a specific contact list from Brevo.
 ### None (Default)
 ```
 Get-BrevoContactList [-listName <String>] [-None] [-limit <Int32>] [-offset <Int32>] [-sort <String>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ### ByListId
 ```
 Get-BrevoContactList [-listId <Int32>] [-limit <Int32>] [-offset <Int32>] [-sort <String>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ### ByFolderId
 ```
 Get-BrevoContactList [-folderId <Int32>] [-listName <String>] [-limit <Int32>] [-offset <Int32>]
- [-sort <String>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-sort <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -154,21 +154,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -sort
 The sorting criteria for the retrieved contact lists.
 
@@ -195,4 +180,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
+
+
 

@@ -6,7 +6,7 @@ Delete a sender domain in Brevo.
 ## SYNTAX
 
 ```
-Remove-BrevoSender [-SenderId] <String> [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Remove-BrevoSender [-SenderId] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -22,21 +22,6 @@ Removes the sender domain with ID 1234567890 from Brevo.
 ```
 
 ## PARAMETERS
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -SenderId
 The ID of the sender domain to be removed.
@@ -63,4 +48,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
+
+
 

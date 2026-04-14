@@ -7,7 +7,7 @@ Creates a new CRM attribute for deals or companies in Brevo.
 
 ```
 New-BrevoCrmAttribute [-Entity] <String> [-Name] <String> [[-Label] <String>] [[-Type] <String>] [-IsRequired]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -94,21 +94,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -Type
 The data type of the attribute (e.g., "text", "number", "date").
 
@@ -136,5 +121,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## RELATED LINKS
 
 [https://developers.brevo.com/reference/create-an-attribute](https://developers.brevo.com/reference/create-an-attribute)
+
+
 
 

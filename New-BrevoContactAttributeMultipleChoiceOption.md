@@ -7,14 +7,14 @@ Add one or more options to a multiple-choice contact attribute in Brevo.
 
 ```
 New-BrevoContactAttributeMultipleChoiceOption [[-Category] <String>] [-Name] <String> [-Option] <Object>
- [-ProgressAction <ActionPreference>] [-WhatIf] [-Confirm] [<CommonParameters>]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
 The New-BrevoContactAttributeMultipleChoiceOption function adds options to an existing
 multiple-choice contact attribute.
 This implementation delegates to
-\`Update-BrevoContactAttribute\`.
+`Update-BrevoContactAttribute`.
 
 ## EXAMPLES
 
@@ -23,14 +23,14 @@ This implementation delegates to
 New-BrevoContactAttributeMultipleChoiceOption -Category normal -Name Tags -Option 'OptA'
 ```
 
-Adds option 'OptA' to the multiple-choice attribute \`Tags\`.
+Adds option 'OptA' to the multiple-choice attribute `Tags`.
 
 ### EXAMPLE 2
 ```
 New-BrevoContactAttributeMultipleChoiceOption -Name Tags -Option @('OptA','OptB')
 ```
 
-Adds two options to the multiple-choice attribute \`Tags\`.
+Adds two options to the multiple-choice attribute `Tags`.
 
 ## PARAMETERS
 
@@ -67,7 +67,7 @@ Accept wildcard characters: False
 ### -Option
 Array of options to add.
 The structure depends on API expectations: typically an array
-of strings or objects containing \`value\`/\`label\` pairs.
+of strings or objects containing `value`/`label` pairs.
 Example: @('OptA','OptB') or @(@{label='A'; value='a'})
 
 ```yaml
@@ -79,21 +79,6 @@ Required: True
 Position: 3
 Default value: None
 Accept pipeline input: True (ByValue)
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
@@ -139,4 +124,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
+
+
 

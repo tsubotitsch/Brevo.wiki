@@ -8,12 +8,12 @@ Retrieves companies from Brevo CRM.
 ### List (Default)
 ```
 Get-BrevoCompany [-Limit <Int64>] [-Offset <Int64>] [-Sort <String>] [-SortBy <String>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ### ById
 ```
-Get-BrevoCompany -Id <String> [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-BrevoCompany -Id <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -86,21 +86,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -Sort
 The sort order for the results.
 Valid values are "asc" or "desc".
@@ -146,5 +131,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 [https://developers.brevo.com/reference/get-companies](https://developers.brevo.com/reference/get-companies)
 
 [https://developers.brevo.com/reference/get-a-company](https://developers.brevo.com/reference/get-a-company)
+
+
 
 

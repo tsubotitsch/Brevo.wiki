@@ -7,12 +7,12 @@ Retrieves files from Brevo CRM.
 
 ### List (Default)
 ```
-Get-BrevoCrmFile [-Limit <Int64>] [-Offset <Int64>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-BrevoCrmFile [-Limit <Int64>] [-Offset <Int64>] [<CommonParameters>]
 ```
 
 ### ById
 ```
-Get-BrevoCrmFile -Id <String> [-ProgressAction <ActionPreference>] [<CommonParameters>]
+Get-BrevoCrmFile -Id <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -85,21 +85,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### CommonParameters
 This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
@@ -114,5 +99,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 [https://developers.brevo.com/reference/get-files](https://developers.brevo.com/reference/get-files)
 
 [https://developers.brevo.com/reference/get-a-file](https://developers.brevo.com/reference/get-a-file)
+
+
 
 

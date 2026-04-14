@@ -6,7 +6,7 @@ Removes a contact attribute from the Brevo system.
 ## SYNTAX
 
 ```
-Remove-BrevoContactAttribute [-category] <String> [-Name] <String> [-ProgressAction <ActionPreference>]
+Remove-BrevoContactAttribute [-category] <String> [-Name] <String> 
  [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
@@ -56,21 +56,6 @@ Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -Confirm
 Prompts you for confirmation before running the cmdlet.
 
@@ -114,4 +99,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
+
+
 

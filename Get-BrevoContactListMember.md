@@ -7,7 +7,7 @@ Retrieves members of a specified contact list.
 
 ```
 Get-BrevoContactListMember [-listId] <Int32> [[-modifiedSince] <String>] [[-limit] <Int32>] [[-offset] <Int32>]
- [[-sort] <String>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [[-sort] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -94,21 +94,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -sort
 Sorts the results in ascending or descending order of record creation. 
 If not provided, the default order is descending.
@@ -139,4 +124,6 @@ This function uses the Invoke-BrevoCall cmdlet to make the API call to retrieve 
 Ensure that the Invoke-BrevoCall cmdlet is properly configured and available in your environment.
 
 ## RELATED LINKS
+
+
 

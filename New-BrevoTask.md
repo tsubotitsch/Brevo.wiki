@@ -8,7 +8,7 @@ Creates a new task in Brevo CRM.
 ```
 New-BrevoTask [-Name] <String> [[-Description] <String>] [[-DueDate] <DateTime>] [[-Priority] <String>]
  [[-Status] <String>] [[-AssignedToId] <Int32>] [[-LinkedContactIds] <Int32[]>] [[-LinkedDealIds] <String[]>]
- [[-LinkedCompanyIds] <String[]>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [[-LinkedCompanyIds] <String[]>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -147,21 +147,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -Status
 The current status of the task.
 
@@ -189,5 +174,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## RELATED LINKS
 
 [https://developers.brevo.com/reference/create-a-task](https://developers.brevo.com/reference/create-a-task)
+
+
 
 

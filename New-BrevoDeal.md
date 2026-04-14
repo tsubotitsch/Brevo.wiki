@@ -9,7 +9,7 @@ Creates a new deal in Brevo CRM.
 New-BrevoDeal [-Title] <String> [[-Value] <Decimal>] [[-Currency] <String>] [[-Status] <String>]
  [[-PipelineId] <String>] [[-StageId] <String>] [[-ExpectedCloseDate] <DateTime>]
  [[-ProbabilityPercentage] <Int32>] [[-LinkedContactIds] <Int32[]>] [[-LinkedCompanyIds] <String[]>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -117,21 +117,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -StageId
 The ID of the stage within the pipeline.
 
@@ -205,5 +190,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## RELATED LINKS
 
 [https://developers.brevo.com/reference/create-a-deal](https://developers.brevo.com/reference/create-a-deal)
+
+
 
 

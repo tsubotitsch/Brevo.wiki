@@ -6,7 +6,7 @@ Removes a contact from the system using the specified identifier.
 ## SYNTAX
 
 ```
-Remove-BrevoContact [-Identifier] <String> [-ProgressAction <ActionPreference>] [-WhatIf] [-Confirm]
+Remove-BrevoContact [-Identifier] <String> [-WhatIf] [-Confirm]
  [<CommonParameters>]
 ```
 
@@ -43,21 +43,6 @@ Required: True
 Position: 1
 Default value: None
 Accept pipeline input: True (ByPropertyName)
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
@@ -103,4 +88,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 This function supports ShouldProcess for safety, and has a high confirm impact.
 
 ## RELATED LINKS
+
+
 

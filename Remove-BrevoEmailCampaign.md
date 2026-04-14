@@ -6,7 +6,7 @@ Removes an email campaign by its ID.
 ## SYNTAX
 
 ```
-Remove-BrevoEmailCampaign [-campaignId] <String> [-ProgressAction <ActionPreference>] [-WhatIf] [-Confirm]
+Remove-BrevoEmailCampaign [-campaignId] <String> [-WhatIf] [-Confirm]
  [<CommonParameters>]
 ```
 
@@ -37,21 +37,6 @@ Required: True
 Position: 1
 Default value: None
 Accept pipeline input: True (ByPropertyName)
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
@@ -96,4 +81,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
+
+
 

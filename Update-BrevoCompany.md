@@ -9,7 +9,7 @@ Updates an existing company in Brevo CRM.
 Update-BrevoCompany [-Id] <String> [[-Name] <String>] [[-Email] <String>] [[-Phone] <String>]
  [[-Website] <String>] [[-Address] <String>] [[-City] <String>] [[-State] <String>] [[-ZipCode] <String>]
  [[-Country] <String>] [[-Industry] <String>] [[-NumberOfEmployees] <Int32>] [[-Revenue] <Decimal>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -162,21 +162,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -Revenue
 The updated annual revenue (stored as the 'annual_revenue' attribute).
 
@@ -249,5 +234,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## RELATED LINKS
 
 [https://developers.brevo.com/reference/update-company](https://developers.brevo.com/reference/update-company)
+
+
 
 

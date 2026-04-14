@@ -7,7 +7,7 @@ Creates a new note in Brevo CRM.
 
 ```
 New-BrevoNote [-Text] <String> [[-ContactIds] <Int32[]>] [[-DealIds] <String[]>] [[-CompanyIds] <String[]>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -70,21 +70,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -Text
 The text content of the note.
 This parameter is mandatory and must be between 1 and 3000 characters.
@@ -113,5 +98,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## RELATED LINKS
 
 [https://developers.brevo.com/reference/create-a-note](https://developers.brevo.com/reference/create-a-note)
+
+
 
 

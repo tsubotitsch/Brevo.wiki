@@ -8,12 +8,12 @@ Creates a new contact in Brevo with the specified details.
 ```
 New-BrevoContact [-Email] <String> [[-ext_id] <String>] [[-ListIds] <Int32[]>] [[-attributes] <Object>]
  [-emailBlacklisted] [-smsBlacklisted] [-updateEnabled] [-CreateMultiChoiceOptions]
- [[-smtpBlacklistSender] <String[]>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [[-smtpBlacklistSender] <String[]>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-The \`New-BrevoContact\` function allows you to create a new contact in Brevo by providing details such as email, list IDs, attributes, and other optional parameters.
-It supports updating an existing contact if the \`-updateEnabled\` switch is set.
+The `New-BrevoContact` function allows you to create a new contact in Brevo by providing details such as email, list IDs, attributes, and other optional parameters.
+It supports updating an existing contact if the `-updateEnabled` switch is set.
 
 ## EXAMPLES
 
@@ -29,7 +29,7 @@ New-BrevoContact -Email "example@example.com" -ListIds 1,2 -Attributes @{"FIRSTN
 A hashtable containing attributes and their values for the contact.
 The attributes should be passed in uppercase letters.
 Ensure the attributes exist in your Brevo account.
-For example: \`-attributes @{"FIRSTNAME"="John"; "LASTNAME"="Doe"}\`.
+For example: `-attributes @{"FIRSTNAME"="John"; "LASTNAME"="Doe"}`.
 ATTENTION: multi-choice options must be available in Brevo before assigning them.
 
 ```yaml
@@ -123,21 +123,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -smsBlacklisted
 A switch to blacklist the contact for SMS.
 This parameter is optional.
@@ -156,7 +141,7 @@ Accept wildcard characters: False
 
 ### -smtpBlacklistSender
 An array of transactional email forbidden senders for the contact.
-This is only applicable if \`-updateEnabled:$true\`.
+This is only applicable if `-updateEnabled:$true`.
 
 ```yaml
 Type: String[]
@@ -172,7 +157,7 @@ Accept wildcard characters: False
 
 ### -updateEnabled
 A switch to enable updating an existing contact in the same request.
-Default is \`$false\`.
+Default is `$false`.
 
 ```yaml
 Type: SwitchParameter
@@ -197,4 +182,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
+
+
 

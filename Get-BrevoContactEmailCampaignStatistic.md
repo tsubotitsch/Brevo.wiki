@@ -8,20 +8,20 @@ Retrieve email campaign statistics for a contact from Brevo.
 ### Id (Default)
 ```
 Get-BrevoContactEmailCampaignStatistic [-Id <String>] [-Limit <Int32>] [-Offset <Int32>] [-Sort <String>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ### Email
 ```
 Get-BrevoContactEmailCampaignStatistic [-Email <String>] [-Limit <Int32>] [-Offset <Int32>] [-Sort <String>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
 The Get-BrevoContactEmailCampaignStatistic function fetches email campaign statistics
 for a given contact (by id or email) from the Brevo API.
 It forwards the request to
-\`Invoke-BrevoCall\` and returns the API result.
+`Invoke-BrevoCall` and returns the API result.
 
 ## EXAMPLES
 
@@ -103,23 +103,8 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -Sort
-Sort order: \`asc\` or \`desc\` (optional).
+Sort order: `asc` or `desc` (optional).
 
 ```yaml
 Type: String
@@ -144,4 +129,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
+
+
 

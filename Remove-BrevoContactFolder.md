@@ -6,7 +6,7 @@ Removes a contact folder by its ID.
 ## SYNTAX
 
 ```
-Remove-BrevoContactFolder [-folderId] <String> [-ProgressAction <ActionPreference>] [-WhatIf] [-Confirm]
+Remove-BrevoContactFolder [-folderId] <String> [-WhatIf] [-Confirm]
  [<CommonParameters>]
 ```
 
@@ -55,21 +55,6 @@ Required: True
 Position: 1
 Default value: None
 Accept pipeline input: True (ByPropertyName)
-Accept wildcard characters: False
-```
-
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
@@ -122,4 +107,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
     depending on your PowerShell settings.
 
 ## RELATED LINKS
+
+
 

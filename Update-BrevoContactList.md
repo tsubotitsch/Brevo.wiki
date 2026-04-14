@@ -7,11 +7,11 @@ Updates a contact list by modifying its name or moving it to a different folder.
 
 ```
 Update-BrevoContactList [-listId] <Int32> [[-Name] <String>] [[-folderid] <Int32>]
- [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-The \`Update-BrevoContactList\` function allows you to update the properties of an existing contact list. 
+The `Update-BrevoContactList` function allows you to update the properties of an existing contact list. 
 You can either update the name of the list or move it to a different folder by specifying the folder ID. 
 Only one of these properties (name or folderId) can be updated at a time.
 
@@ -83,21 +83,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### CommonParameters
 This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
@@ -108,4 +93,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
+
+
 

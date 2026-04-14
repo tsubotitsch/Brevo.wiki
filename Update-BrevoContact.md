@@ -8,7 +8,7 @@ Updates a contact in Brevo.
 ```
 Update-BrevoContact [-Identifier] <String> [[-ext_id] <String>] [[-emailBlacklisted] <Boolean>]
  [[-smsBlacklisted] <Boolean>] [[-ListIds] <Int32[]>] [[-unlinkListIds] <Int32[]>] [[-attributes] <Object>]
- [-AddMultiChoiceOptions] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+ [-AddMultiChoiceOptions] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -145,21 +145,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -ProgressAction
-{{ Fill ProgressAction Description }}
-
-```yaml
-Type: ActionPreference
-Parameter Sets: (All)
-Aliases: proga
-
-Required: False
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -smsBlacklisted
 Optional.
 Set/unset this field to blacklist/allow the contact for SMS.
@@ -210,5 +195,7 @@ https://developers.brevo.com/reference/updatebatchcontacts)
 
 [https://developers.brevo.com/reference/updatecontact
 https://developers.brevo.com/reference/updatebatchcontacts]()
+
+
 
 
