@@ -42,6 +42,15 @@
 ### [Get-BrevoContactSegment](Get-BrevoContactSegment.md)
 {{ Fill in the Description }}
 
+### [Get-BrevoCrmAttribute](Get-BrevoCrmAttribute.md)
+{{ Fill in the Description }}
+
+### [Get-BrevoCrmFile](Get-BrevoCrmFile.md)
+{{ Fill in the Description }}
+
+### [Get-BrevoDeal](Get-BrevoDeal.md)
+{{ Fill in the Description }}
+
 ### [Get-BrevoDomain](Get-BrevoDomain.md)
 {{ Fill in the Description }}
 
@@ -51,7 +60,13 @@
 ### [Get-BrevoNote](Get-BrevoNote.md)
 {{ Fill in the Description }}
 
+### [Get-BrevoPipeline](Get-BrevoPipeline.md)
+{{ Fill in the Description }}
+
 ### [Get-BrevoSender](Get-BrevoSender.md)
+{{ Fill in the Description }}
+
+### [Get-BrevoTask](Get-BrevoTask.md)
 {{ Fill in the Description }}
 
 ### [Get-BrevoUser](Get-BrevoUser.md)
@@ -69,6 +84,9 @@
 ### [Invoke-BrevoCall](Invoke-BrevoCall.md)
 {{ Fill in the Description }}
 
+### [New-BrevoCompany](New-BrevoCompany.md)
+{{ Fill in the Description }}
+
 ### [New-BrevoContact](New-BrevoContact.md)
 {{ Fill in the Description }}
 
@@ -84,6 +102,15 @@
 ### [New-BrevoContactList](New-BrevoContactList.md)
 {{ Fill in the Description }}
 
+### [New-BrevoCrmAttribute](New-BrevoCrmAttribute.md)
+{{ Fill in the Description }}
+
+### [New-BrevoCrmFile](New-BrevoCrmFile.md)
+{{ Fill in the Description }}
+
+### [New-BrevoDeal](New-BrevoDeal.md)
+{{ Fill in the Description }}
+
 ### [New-BrevoDomain](New-BrevoDomain.md)
 {{ Fill in the Description }}
 
@@ -91,6 +118,12 @@
 {{ Fill in the Description }}
 
 ### [New-BrevoSender](New-BrevoSender.md)
+{{ Fill in the Description }}
+
+### [New-BrevoTask](New-BrevoTask.md)
+{{ Fill in the Description }}
+
+### [Remove-BrevoCompany](Remove-BrevoCompany.md)
 {{ Fill in the Description }}
 
 ### [Remove-BrevoContact](Remove-BrevoContact.md)
@@ -108,6 +141,15 @@
 ### [Remove-BrevoContactList](Remove-BrevoContactList.md)
 {{ Fill in the Description }}
 
+### [Remove-BrevoCrmAttribute](Remove-BrevoCrmAttribute.md)
+{{ Fill in the Description }}
+
+### [Remove-BrevoCrmFile](Remove-BrevoCrmFile.md)
+{{ Fill in the Description }}
+
+### [Remove-BrevoDeal](Remove-BrevoDeal.md)
+{{ Fill in the Description }}
+
 ### [Remove-BrevoDomain](Remove-BrevoDomain.md)
 {{ Fill in the Description }}
 
@@ -120,10 +162,22 @@
 ### [Remove-BrevoSender](Remove-BrevoSender.md)
 {{ Fill in the Description }}
 
+### [Remove-BrevoTask](Remove-BrevoTask.md)
+{{ Fill in the Description }}
+
 ### [Send-BrevoEmailCampaign](Send-BrevoEmailCampaign.md)
 {{ Fill in the Description }}
 
+### [Set-BrevoCompanyLink](Set-BrevoCompanyLink.md)
+{{ Fill in the Description }}
+
+### [Set-BrevoDealLink](Set-BrevoDealLink.md)
+{{ Fill in the Description }}
+
 ### [Test-BrevoDomain](Test-BrevoDomain.md)
+{{ Fill in the Description }}
+
+### [Update-BrevoCompany](Update-BrevoCompany.md)
 {{ Fill in the Description }}
 
 ### [Update-BrevoContact](Update-BrevoContact.md)
@@ -138,7 +192,13 @@
 ### [Update-BrevoContactList](Update-BrevoContactList.md)
 {{ Fill in the Description }}
 
+### [Update-BrevoDeal](Update-BrevoDeal.md)
+{{ Fill in the Description }}
+
 ### [Update-BrevoNote](Update-BrevoNote.md)
+{{ Fill in the Description }}
+
+### [Update-BrevoTask](Update-BrevoTask.md)
 {{ Fill in the Description }}
 
 

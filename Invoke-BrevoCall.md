@@ -5,8 +5,15 @@ Makes API calls to the Brevo API.
 
 ## SYNTAX
 
+### Body
 ```
 Invoke-BrevoCall -uri <String> [-method <Object>] [-body <Object>] [-limit <Object>] [-offset <Object>]
+ [-returnobject <Object>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+```
+
+### Form
+```
+Invoke-BrevoCall -uri <String> [-method <Object>] [-Form <Hashtable>] [-limit <Object>] [-offset <Object>]
  [-returnobject <Object>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
@@ -44,7 +51,22 @@ This should be a PowerShell object that will be converted to JSON.
 
 ```yaml
 Type: Object
-Parameter Sets: (All)
+Parameter Sets: Body
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Form
+{{ Fill Form Description }}
+
+```yaml
+Type: Hashtable
+Parameter Sets: Form
 Aliases:
 
 Required: False

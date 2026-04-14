@@ -58,11 +58,36 @@
     - [Remove-BrevoEmailCampaign](Remove-BrevoEmailCampaign)
     - [Send-BrevoEmailCampaign](Send-BrevoEmailCampaign)
 - Sales CRM
+  - Attributes
+    - [Get-BrevoCrmAttribute](Get-BrevoCrmAttribute)
+    - [New-BrevoCrmAttribute](New-BrevoCrmAttribute)
+    - [Remove-BrevoCrmAttribute](Remove-BrevoCrmAttribute)
   - Companies
     - [Get-BrevoCompany](Get-BrevoCompany)
+    - [New-BrevoCompany](New-BrevoCompany)
+    - [Remove-BrevoCompany](Remove-BrevoCompany)
+    - [Set-BrevoCompanyLink](Set-BrevoCompanyLink)
+    - [Update-BrevoCompany](Update-BrevoCompany)
+  - Deals
+    - [Get-BrevoDeal](Get-BrevoDeal)
+    - [New-BrevoDeal](New-BrevoDeal)
+    - [Remove-BrevoDeal](Remove-BrevoDeal)
+    - [Set-BrevoDealLink](Set-BrevoDealLink)
+    - [Update-BrevoDeal](Update-BrevoDeal)
+  - Files
+    - [Get-BrevoCrmFile](Get-BrevoCrmFile)
+    - [New-BrevoCrmFile](New-BrevoCrmFile)
+    - [Remove-BrevoCrmFile](Remove-BrevoCrmFile)
   - Notes
     - [Get-BrevoNote](Get-BrevoNote)
     - [New-BrevoNote](New-BrevoNote)
     - [Remove-BrevoNote](Remove-BrevoNote)
     - [Update-BrevoNote](Update-BrevoNote)
+  - Pipelines
+    - [Get-BrevoPipeline](Get-BrevoPipeline)
+  - Tasks
+    - [Get-BrevoTask](Get-BrevoTask)
+    - [New-BrevoTask](New-BrevoTask)
+    - [Remove-BrevoTask](Remove-BrevoTask)
+    - [Update-BrevoTask](Update-BrevoTask)
 
