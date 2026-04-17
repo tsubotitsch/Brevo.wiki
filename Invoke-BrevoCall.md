@@ -5,6 +5,12 @@ Makes API calls to the Brevo API.
 
 ## SYNTAX
 
+### Default (Default)
+```
+Invoke-BrevoCall -uri <String> [-method <Object>] [-limit <Object>] [-offset <Object>] [-returnobject <Object>]
+ [<CommonParameters>]
+```
+
 ### Body
 ```
 Invoke-BrevoCall -uri <String> [-method <Object>] [-body <Object>] [-limit <Object>] [-offset <Object>]
