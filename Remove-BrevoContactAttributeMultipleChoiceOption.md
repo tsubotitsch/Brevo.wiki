@@ -6,15 +6,15 @@ Remove one or more options from a multiple-choice contact attribute in Brevo.
 ## SYNTAX
 
 ```
-Remove-BrevoContactAttributeMultipleChoiceOption [-Name] <String> [-OptionName] <Object>
+Remove-BrevoContactAttributeMultipleChoiceOption [-Name] <String> [-Option] <Object>
  [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
 The Remove-BrevoContactAttributeMultipleChoiceOption function deletes specified options
 from a multiple-choice contact attribute.
-Provide option identifiers or option values
-depending on how options are represented in your installation.
+Provide option values
+as represented in your installation.
 The function sends a
 DELETE request to the Brevo API endpoint for multi-choice options.
 
@@ -22,14 +22,14 @@ DELETE request to the Brevo API endpoint for multi-choice options.
 
 ### EXAMPLE 1
 ```
-Remove-BrevoContactAttributeMultipleChoiceOption -Category normal -Name Tags -OptionIds 123,124
+Remove-BrevoContactAttributeMultipleChoiceOption -Name Tags -Option 123
 ```
 
-Removes options with ids 123 and 124 from the "Tags" multiple-choice attribute.
+Removes option 123 from the "Tags" multiple-choice attribute.
 
 ### EXAMPLE 2
 ```
-Remove-BrevoContactAttributeMultipleChoiceOption -Category normal -Name Tags -Options "OptA","OptB"
+Remove-BrevoContactAttributeMultipleChoiceOption -Name Tags -Option "OptA","OptB"
 ```
 
 Removes options with values "OptA" and "OptB" from the "Tags" attribute.
@@ -51,13 +51,14 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -OptionName
-Name of the existing multiple-choice attribute option that you want to delete
+### -Option
+Option value to remove.
+Can be a single value or an array of values.
 
 ```yaml
 Type: Object
 Parameter Sets: (All)
-Aliases:
+Aliases: OptionName
 
 Required: True
 Position: 2
